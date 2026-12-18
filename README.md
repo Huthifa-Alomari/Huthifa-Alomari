@@ -4,7 +4,7 @@ Computer Science student at **JUST** and **42 Irbid** 🇯🇴. I'm focused on *
 
 - 🤖 Now: training ML models (Random Forest, XGBoost) on real-world data
 - 🎓 Harvard **CS50x** certified · 42 Common Core student
-- 💼 [LinkedIn](https://www.linkedin.com/in/huthifa-alomari-088471330) · 🌐 [Portfolio](https://huthifa-alomari.github.io/portfolio_uni/) · 📧 huthifaalomari63@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/huthifa-alomari-088471330) · 🌐 [Portfolio](https://huthifa-alomari.github.io/) · 📧 huthifaalomari63@gmail.com
 
 ## 🛠️ Tech
 
@@ -41,7 +41,7 @@ Computer Science student at **JUST** and **42 Irbid** 🇯🇴. I'm focused on *
 | [**42_common_core**](https://github.com/Huthifa-Alomari/42_common_core) | My 42 projects: my own C library, `printf`, `get_next_line` and `push_swap` | C, Make |
 | [**fastapi-learn**](https://github.com/Huthifa-Alomari/fastapi-learn) | REST API for a social app with JWT login, posts and votes | FastAPI, PostgreSQL, Docker |
 
-**Web projects:** [Library Information System](https://github.com/Huthifa-Alomari/library-information-system) (PHP, MySQL) · [Task Master](https://github.com/Huthifa-Alomari/flask_intro) (Flask) · [Portfolio](https://github.com/Huthifa-Alomari/portfolio_uni) (HTML, CSS, JS)
+**Web projects:** [Library Information System](https://github.com/Huthifa-Alomari/library-information-system) (PHP, MySQL) · [Task Master](https://github.com/Huthifa-Alomari/flask_intro) (Flask) · [Portfolio](https://github.com/Huthifa-Alomari/huthifa-alomari.github.io) (HTML, CSS, JS)
 
 ## 🎓 42 Common Core
 
